@@ -36,7 +36,7 @@ app.post('/send-mail', async (req, res) => {
 
   try {
     const info = await transporter.sendMail({
-      from: `"LibTrack" <${process.env.EMAIL_USER}>`,
+      from: `"EXAM ZEN" <${process.env.EMAIL_USER}>`,
       to,
       subject,
       html,
